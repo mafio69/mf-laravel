@@ -1,4 +1,4 @@
-FROM php:8.5.3RC1-fpm
+FROM php:8.5.14-fpm
 
 ENV APP_ENV=${APP_ENV:-prod} \
     WEB_PORT_EXPOSED=${WEB_PORT_EXPOSED:-8077} \
